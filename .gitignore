@@ -1,0 +1,94 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+.m2/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+*.ids
+*.orig
+*.class
+
+# IDE - VS Code
+.vscode/
+.settings/
+.classpath
+.project
+
+# IDE - Eclipse
+.eclipse/
+.settings/
+*.classpath
+*.project
+
+# IDE - NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS - macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# OS - Windows
+Thumbs.db
+ehthumbs.db
+
+# Java
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Generated
+generated/
+target/
+
+# Gradle
+.gradle/
+build/
+
+# Spring Boot
+/bin/
+/lib/
+
+# Database
+*.db
+*.sqlite
+
+# Environment
+.env
+.env.local
+*.jks
+*.keystore
+
+# Misc
+*.swp
+*.swo
+*~
+.DS_Store
+.*.swp
+.*.swo
